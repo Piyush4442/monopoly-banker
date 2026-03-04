@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monopoly Banker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🏦 Monopoly Banker</h1>
+
+    <!-- TOP NAV -->
+    <div style="margin: 15px;">
+        <button class="blue" onclick="showLedger()">View Ledger</button>
+        <button class="red" onclick="endGame()">End Game</button>
+    </div>
+
+    <!-- MAIN PAGE -->
+    <div id="mainPage">
+
+        <div class="add-player">
+            <input type="text" id="playerName" placeholder="Enter player name">
+            <button class="green" onclick="addPlayer()">Add Player</button>
+        </div>
+
+        <div style="margin:20px;">
+            <label>Select Player:</label>
+            <select id="playerSelect" onchange="renderSelectedPlayer()"></select>
+        </div>
+
+        <div id="selectedPlayerCard"></div>
+
+    </div>
+
+    <!-- LEDGER PAGE -->
+    <div id="ledgerPage" style="display:none;">
+        <h2>📜 Transaction Ledger</h2>
+        <div id="transactions"></div>
+        <div style="margin:20px;">
+            <button class="yellow" onclick="showMain()">Back to Game</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
